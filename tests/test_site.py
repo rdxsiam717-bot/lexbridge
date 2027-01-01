@@ -22,5 +22,10 @@ for bp in ["max-width:560px","max-width:860px","max-width:1420px","min-width:190
  check("breakpoint "+bp, bp in css)
 check("robots derives from config", BASE+"/sitemap.xml" in open(os.path.join(ROOT,"robots.txt")).read())
 check("sitemap derives from config", BASE+"/about/" in open(os.path.join(ROOT,"sitemap.xml")).read())
+allowed={"hriduan-workspace.github.io","technogalaxy.tech","game-verse.live"}
+for route,rel in ROUTES.items():
+ html=open(os.path.join(ROOT,rel)).read()
+ hosts={h for h in re.findall(r'href="https://([^/"]+)',html)}
+ check("outbound allowlist "+route, hosts<=allowed)
 check("share uses live URL", "location.href" in open(os.path.join(ROOT,"assets/site.js")).read())
 print(len(fails),"failures"); sys.exit(1 if fails else 0)

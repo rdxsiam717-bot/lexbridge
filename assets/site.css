@@ -3,8 +3,8 @@
 [data-theme=dark]{--bg:#0a0b12;--panel:#10121e;--ink:#f2ecdc;--muted:#b7bacb;--gold:#d9b45b;--gold2:#e8c877;--line:#333650;--navy:#11142b;--hero1:#0a0b16;--hero2:#1a1d38;--focus:#ffd97a}
 *{box-sizing:border-box}html{scroll-behavior:smooth}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
-body{margin:0;background:var(--bg);color:var(--ink);font-family:Inter,system-ui,-apple-system,'Segoe UI',sans-serif;line-height:1.6}
-.serif,h1,h2,h3{font-family:'Playfair Display',Georgia,'Times New Roman',serif;font-weight:500}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:system-ui,-apple-system,'Segoe UI',sans-serif;line-height:1.6}
+.serif,h1,h2,h3{font-family:Georgia,'Times New Roman',serif;font-weight:500}
 a{color:inherit}:focus-visible{outline:3px solid var(--focus);outline-offset:3px}
 .skip{position:absolute;left:-9999px;background:var(--panel);padding:.7rem 1rem;z-index:99}.skip:focus{left:1rem;top:1rem}
 header{position:sticky;top:0;z-index:30;background:var(--bg);border-bottom:1px solid var(--line)}
@@ -83,6 +83,20 @@ footer .sp{margin-left:auto}.share{background:transparent;border:1px solid var(-
 @media(min-width:1900px){body{font-size:19px}.bar,main,footer{max-width:1760px}}
 
 
+
+.rich{max-width:1240px;margin:0 auto;padding:3.2rem 2rem}
+.rich h2{font-size:clamp(1.9rem,3.4vw,2.9rem);margin:.3rem 0 1rem}
+.rich .cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:1.1rem;margin-top:1.4rem}
+.rich .cols article{border:1px solid var(--line);border-radius:14px;padding:1.3rem;background:var(--panel)}
+.rich .cols h3{margin:.2rem 0 .5rem;font-size:1.25rem}
+.rich ol.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:1rem;list-style:none;padding:0;counter-reset:st}
+.rich ol.steps li{border-top:2px solid var(--gold);padding-top:.8rem}
+.banner{height:min(52vw,460px);border-radius:18px;background-size:cover;background-position:center;margin:1.6rem 0;border:1px solid var(--line)}
+.banner.library{background-image:var(--img-library)}
+.banner.desk{background-image:var(--img-desk)}
+.rich details{border:1px solid var(--line);border-radius:12px;padding:1rem 1.2rem;margin:.7rem 0;background:var(--panel)}
+.rich summary{cursor:pointer;font-weight:600}
+@media(max-width:560px){.rich{padding:2rem 1.2rem}.banner{height:220px}}
 /* footer never cut off */
 .network{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:.45rem 1.4rem;padding-bottom:1.4rem}
 .network strong{grid-column:1/-1}
