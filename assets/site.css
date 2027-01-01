@@ -82,6 +82,12 @@ footer .sp{margin-left:auto}.share{background:transparent;border:1px solid var(-
 @media(max-width:560px){.practice{grid-template-columns:1fr}.grid{grid-template-columns:1fr}.hero-strip{grid-template-columns:1fr}.hero-strip .areas{border-left:0;padding-left:0}.bar{padding:.65rem 1rem}.gate{margin:1.2rem}.consult{margin:1rem}}
 @media(min-width:1900px){body{font-size:19px}.bar,main,footer{max-width:1760px}}
 
+
+/* footer never cut off */
+.network{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:.45rem 1.4rem;padding-bottom:1.4rem}
+.network strong{grid-column:1/-1}
+footer{padding-bottom:calc(1.4rem + env(safe-area-inset-bottom))}
+@media(max-width:560px){.network{grid-template-columns:1fr 1fr;padding:1.2rem}footer{flex-direction:column;align-items:flex-start}}
 /* glitch fixes from 1920px audit */
 .card svg{width:44px;height:44px;color:var(--gold);margin:.4rem 0}
 .card .no{font-family:Georgia,serif;color:var(--muted)}
