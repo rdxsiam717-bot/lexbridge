@@ -81,6 +81,17 @@ footer .sp{margin-left:auto}.share{background:transparent;border:1px solid var(-
 @media(max-width:860px){.hero{grid-template-columns:1fr}.colonnade{min-height:340px}.lower{grid-template-columns:1fr}.lower>section{border-left:0;border-top:1px solid var(--line)}.grid{grid-template-columns:1fr 1fr}nav.main{display:none;position:absolute;top:100%;left:0;right:0;background:var(--bg);flex-direction:column;align-items:flex-start;padding:1.2rem 2rem;border-bottom:1px solid var(--gold)}nav.main.open{display:flex}.menu-btn{display:block;margin-left:auto}.hero-text,.page-hero,.wrap{padding-left:1.4rem;padding-right:1.4rem}}
 @media(max-width:560px){.practice{grid-template-columns:1fr}.grid{grid-template-columns:1fr}.hero-strip{grid-template-columns:1fr}.hero-strip .areas{border-left:0;padding-left:0}.bar{padding:.65rem 1rem}.gate{margin:1.2rem}.consult{margin:1rem}}
 @media(min-width:1900px){body{font-size:19px}.bar,main,footer{max-width:1760px}}
+
+/* glitch fixes from 1920px audit */
+.card svg{width:44px;height:44px;color:var(--gold);margin:.4rem 0}
+.card .no{font-family:Georgia,serif;color:var(--muted)}
+@media(min-width:1181px){.practice h3{min-height:3.7rem}.practice p{min-height:4.6rem}}
+h1 em{padding-right:.09em;letter-spacing:.005em}
+form{max-width:860px}
+.gate ul{grid-template-columns:repeat(5,minmax(0,1fr));align-items:start}
+@media(max-width:1180px){.gate ul{grid-template-columns:repeat(auto-fit,minmax(200px,1fr))}}
+.network{display:flex;flex-wrap:wrap;gap:.35rem 1.3rem;align-items:baseline}
+.network strong{flex-basis:100%}
 /* anti-clip audit fixes 2027-01-01 */
 html,body{overflow-x:clip;max-width:100%}
 img,svg{max-width:100%}
