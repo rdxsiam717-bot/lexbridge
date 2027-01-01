@@ -97,6 +97,8 @@ footer .sp{margin-left:auto}.share{background:transparent;border:1px solid var(-
 .rich details{border:1px solid var(--line);border-radius:12px;padding:1rem 1.2rem;margin:.7rem 0;background:var(--panel)}
 .rich summary{cursor:pointer;font-weight:600}
 @media(max-width:560px){.rich{padding:2rem 1.2rem}.banner{height:220px}}
+
+.netlogo{display:inline-block;width:22px;height:22px;vertical-align:-6px;margin-right:.35rem;background-size:contain;background-repeat:no-repeat;background-position:center;background-image:var(--swifthaul-logo)}
 /* footer never cut off */
 .network{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:.45rem 1.4rem;padding-bottom:1.4rem}
 .network strong{grid-column:1/-1}
