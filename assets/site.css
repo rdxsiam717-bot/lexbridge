@@ -81,3 +81,16 @@ footer .sp{margin-left:auto}.share{background:transparent;border:1px solid var(-
 @media(max-width:860px){.hero{grid-template-columns:1fr}.colonnade{min-height:340px}.lower{grid-template-columns:1fr}.lower>section{border-left:0;border-top:1px solid var(--line)}.grid{grid-template-columns:1fr 1fr}nav.main{display:none;position:absolute;top:100%;left:0;right:0;background:var(--bg);flex-direction:column;align-items:flex-start;padding:1.2rem 2rem;border-bottom:1px solid var(--gold)}nav.main.open{display:flex}.menu-btn{display:block;margin-left:auto}.hero-text,.page-hero,.wrap{padding-left:1.4rem;padding-right:1.4rem}}
 @media(max-width:560px){.practice{grid-template-columns:1fr}.grid{grid-template-columns:1fr}.hero-strip{grid-template-columns:1fr}.hero-strip .areas{border-left:0;padding-left:0}.bar{padding:.65rem 1rem}.gate{margin:1.2rem}.consult{margin:1rem}}
 @media(min-width:1900px){body{font-size:19px}.bar,main,footer{max-width:1760px}}
+/* anti-clip audit fixes 2027-01-01 */
+html,body{overflow-x:clip;max-width:100%}
+img,svg{max-width:100%}
+.hero,.practice,.lower,.gate,.network,footer{max-width:100%}
+.hero-text,.practice article,.lower>section,.card{min-width:0;overflow-wrap:break-word}
+.network{line-height:2}
+.network a,.network span{white-space:normal;overflow-wrap:break-word}
+.consult{height:fit-content}
+@media(max-width:1180px){.practice h3,.practice p{min-height:0}.lower{grid-template-columns:1fr 1fr}.consult{grid-column:1/-1}}
+@media(max-width:1024px){.hero{grid-template-columns:1fr;min-height:0}.colonnade{min-height:420px}.hero-text{padding-top:3rem}}
+@media(max-width:860px){.lower{grid-template-columns:1fr}.consult{grid-column:auto;margin:1.2rem}.lower>section{padding:2rem 1.4rem}.gate{margin:1.2rem;padding:1.4rem}.network{padding:1.2rem 1.4rem}footer{padding:1rem 1.4rem;gap:1rem}footer .sp{margin-left:0}}
+@media(max-width:560px){h1{font-size:clamp(2.7rem,13vw,3.6rem)}.logo .name{font-size:1.02rem;letter-spacing:.16em}.logo svg{width:34px;height:30px}.logo .cities{letter-spacing:.18em}.hero-text{padding:2.6rem 1.2rem 2rem}.colonnade{min-height:300px}.ctas .pill{flex:1 1 auto;text-align:center}.practice article{padding:1.4rem 1.2rem}.page-hero{padding:3rem 1.2rem 2.2rem}.wrap{padding:2rem 1.2rem}.eyebrow{letter-spacing:.22em}}
+
