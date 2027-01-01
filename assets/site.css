@@ -24,22 +24,22 @@ nav.main a{text-decoration:none}nav.main a:hover{color:var(--gold)}
 .searchbar.open{display:block}.searchbar input{width:100%;padding:.8rem 1rem;border:1px solid var(--line);border-radius:8px;background:var(--panel);color:var(--ink);font:inherit}
 .searchbar ul{list-style:none;padding:0;margin:.6rem 0}.searchbar li{padding:.35rem 0}
 main{max-width:1560px;margin:auto}
-.hero{display:grid;grid-template-columns:1.02fr .98fr;min-height:640px;border-bottom:1px solid var(--line);overflow:hidden;background:linear-gradient(100deg,var(--hero1) 45%,var(--hero2))}
+.hero{display:grid;grid-template-columns:1fr 1fr;min-height:620px;border-bottom:1px solid var(--line);overflow:hidden;background:linear-gradient(100deg,var(--hero1) 45%,var(--hero2))}
 .hero-text{padding:4.6rem 2rem 2rem 3.2rem;display:flex;flex-direction:column;justify-content:center}
 .eyebrow{letter-spacing:.34em;font-size:.68rem;color:var(--gold);text-transform:uppercase;display:flex;align-items:center;gap:1rem}
 .eyebrow::before{content:"";width:34px;height:1px;background:var(--gold)}
-h1{font-size:clamp(3.2rem,6.2vw,6.4rem);line-height:1.02;margin:1.1rem 0}
+h1{font-size:clamp(3.4rem,5.6vw,6rem);letter-spacing:-.01em;line-height:1.02;margin:1.1rem 0}
 h1 em{color:var(--gold);font-style:italic}
 .lede{max-width:52ch;color:var(--muted);font-size:1.06rem}
 .ctas{display:flex;gap:1rem;flex-wrap:wrap;margin:1.7rem 0 2.6rem}
 .hero-strip{display:grid;grid-template-columns:1fr 1fr;gap:1.4rem;border-top:1px solid var(--line);padding-top:1.2rem;font-size:.72rem;letter-spacing:.18em;text-transform:uppercase}
 .hero-strip .areas{border-left:1px solid var(--line);padding-left:1.4rem;text-transform:none;letter-spacing:.02em;font-size:.85rem;color:var(--muted)}
-.colonnade{position:relative;min-height:520px;background:linear-gradient(180deg,color-mix(in srgb,var(--hero2) 55%,transparent),var(--hero2))}
-.colonnade::before{content:"";position:absolute;inset:0 0 18% 8%;background:repeating-linear-gradient(90deg,transparent 0 26px,color-mix(in srgb,var(--ink) 55%,var(--gold)) 26px 34px,color-mix(in srgb,var(--gold) 45%,var(--bg)) 34px 74px,color-mix(in srgb,var(--ink) 45%,transparent) 74px 84px,transparent 84px 118px);opacity:.75;clip-path:polygon(12% 0,100% 6%,100% 100%,0 100%)}
-.colonnade::after{content:"";position:absolute;left:0;right:0;top:4%;height:9%;background:linear-gradient(180deg,color-mix(in srgb,var(--ink) 70%,var(--gold)),transparent);clip-path:polygon(10% 100%,100% 0,100% 55%,16% 100%);opacity:.8}
-.scales{position:absolute;right:4%;top:16%;width:min(430px,72%);color:var(--gold);opacity:.9;z-index:2}
-.bridge{position:absolute;left:0;right:0;bottom:0;width:100%;height:24%;color:color-mix(in srgb,var(--ink) 65%,var(--gold));z-index:1}
-.practice{display:grid;grid-template-columns:repeat(6,1fr);border-bottom:1px solid var(--line)}
+.colonnade{position:relative;min-height:620px;background-size:cover;background-position:center}
+.colonnade::before{display:none;content:"";position:absolute;inset:0 0 18% 8%;background:repeating-linear-gradient(90deg,transparent 0 26px,color-mix(in srgb,var(--ink) 55%,var(--gold)) 26px 34px,color-mix(in srgb,var(--gold) 45%,var(--bg)) 34px 74px,color-mix(in srgb,var(--ink) 45%,transparent) 74px 84px,transparent 84px 118px);opacity:.75;clip-path:polygon(12% 0,100% 6%,100% 100%,0 100%)}
+.colonnade::after{display:none;content:"";position:absolute;left:0;right:0;top:4%;height:9%;background:linear-gradient(180deg,color-mix(in srgb,var(--ink) 70%,var(--gold)),transparent);clip-path:polygon(10% 100%,100% 0,100% 55%,16% 100%);opacity:.8}
+.scales{display:none;position:absolute;right:4%;top:16%;width:min(430px,72%);color:var(--gold);opacity:.9;z-index:2}
+.bridge{display:none;position:absolute;left:0;right:0;bottom:0;width:100%;height:24%;color:color-mix(in srgb,var(--ink) 65%,var(--gold));z-index:1}
+.practice{display:grid;grid-template-columns:repeat(6,1fr);border-bottom:1px solid var(--line);background:var(--panel)}
 .practice article{padding:1.7rem 1.5rem 2rem;border-left:1px solid var(--line)}
 .practice article:first-child{border-left:0}
 .practice .no{font-family:Georgia,serif;color:var(--muted)}
